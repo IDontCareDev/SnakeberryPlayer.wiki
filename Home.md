@@ -15,4 +15,4 @@ First I tried to setup my idea with an HTML/JavaScript application. But I realiz
 
 
 ## The Future
-I will go on with programming as time permits. I'm planning a full PHP application with a responsive design. So all devices can use it "perfectly". This should be realized with the JQuery mobile framework.
+I will go on with programming as time permits. I'm planning a full PHP application with a responsive design. So all devices can use it "perfectly".
